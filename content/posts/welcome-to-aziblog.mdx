@@ -1,0 +1,73 @@
+---
+title: "Welcome to AZIBLOG"
+description: "Getting started with your new MDX-powered blog"
+date: "2024-06-22"
+author: "Admin"
+tags: ["welcome", "tutorial", "getting-started"]
+image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&q=80"
+---
+
+# Welcome to AZIBLOG
+
+Thank you for choosing **AZIBLOG** – a modern, responsive, and lightning-fast blog system built with Next.js and MDX!
+
+## What's Included
+
+This starter template includes everything you need to launch a professional blog:
+
+- ⚡ **Next.js 14** with App Router for optimal performance
+- 📝 **MDX Support** for rich markdown content with React components
+- 🎨 **Tailwind CSS** for beautiful, responsive design
+- 🏷️ **Dynamic Routing** for blog posts with clean URLs
+- 📊 **SEO-Optimized** with metadata and Open Graph support
+- 🔗 **Related Posts** to keep readers engaged
+- 📱 **Fully Responsive** design for all devices
+
+## Getting Started
+
+### Creating Your First Post
+
+1. Create a new `.mdx` file in the `content/posts/` directory
+2. Add frontmatter with post metadata:
+
+```yaml
+---
+title: "Your Post Title"
+description: "A brief description of your post"
+date: "2024-06-22"
+author: "Your Name"
+tags: ["tag1", "tag2"]
+image: "https://example.com/image.jpg"
+---
+```
+
+3. Write your content in Markdown or MDX format below the frontmatter
+
+### Customizing Your Blog
+
+- Update the site metadata in `src/app/layout.tsx`
+- Modify colors in `tailwind.config.ts`
+- Add custom components to `MDXComponents` in `src/lib/mdx-components.tsx`
+
+## Features
+
+### Static Site Generation (SSG)
+
+All blog posts are pre-rendered at build time for maximum performance. The blog automatically discovers all `.mdx` files in the `content/posts/` directory.
+
+### Related Posts
+
+The system automatically displays related posts based on shared tags. This keeps your readers engaged with more content.
+
+### Image Optimization
+
+Images are automatically optimized using Next.js's Image component for better performance and SEO.
+
+## What's Next?
+
+- Create more blog posts in `content/posts/`
+- Customize the design with your own colors and fonts
+- Add RSS feed support
+- Integrate with a CMS for easier content management
+
+Happy blogging! 🚀

@@ -1,0 +1,62 @@
+---
+title: "MDX: Write Dynamic Content"
+description: "Learn how to use MDX to create interactive blog posts"
+date: "2024-06-16"
+author: "Content Team"
+tags: ["mdx", "tutorial", "getting-started"]
+image: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80"
+---
+
+# MDX: Write Dynamic Content
+
+MDX allows you to use React components inside Markdown files, creating rich, interactive content.
+
+## What is MDX?
+
+MDX combines Markdown with JSX, letting you:
+
+- Write standard Markdown
+- Embed React components
+- Pass props to components
+- Use JavaScript expressions
+
+## Basic Example
+
+You can use Markdown syntax normally:
+
+# Heading 1
+## Heading 2
+
+And mix in React components seamlessly.
+
+## Custom Components
+
+Define custom components for your content:
+
+```typescript
+export function CustomComponent({ title }) {
+  return <div className="bg-blue-100 p-4 rounded">{title}</div>
+}
+```
+
+Then use them in your MDX:
+
+```mdx
+<CustomComponent title="Hello MDX!" />
+```
+
+## Benefits
+
+- **Interactive Content**: Add buttons, forms, and interactive elements
+- **Code Snippets**: Syntax-highlighted code with language detection
+- **Reusable Components**: Create once, use everywhere
+- **Dynamic Data**: Fetch and display data from APIs
+
+## Getting Started
+
+1. Install `next-mdx-remote`
+2. Create `.mdx` files with frontmatter
+3. Define your custom components
+4. Render with `MDXRemote`
+
+MDX opens up new possibilities for content creators!
